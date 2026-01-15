@@ -1,0 +1,10 @@
+h1
+p
+h2
+p
+image with alt text - submit image with assignment
+Original has credits with link - I'll do a link to a similar plush - I FOUND THE ACTUAL ONE AND THEY JUST RESTOCKED
+p
+table - 2 columns - top row header - 3 rows of content
+
+I noticed there's marks for following the sample... I hope my <p> at the end won't count as variation... I could remove it...  If it does it does... I like it there.
